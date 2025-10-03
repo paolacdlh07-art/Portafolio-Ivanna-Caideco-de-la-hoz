@@ -1,0 +1,233 @@
+body {
+  /*El diseño general del body como el color, tipo de letra y otro tipo de organizacion*/
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: #B0B0B0;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .container {
+    /* Aqui esta el diseño de el apartado de mi carrera */
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .info {
+    flex: 2;
+  }
+
+  .compacto{
+    margin-top: -20px;
+  }
+
+  .underline{
+    width: 20rem;
+    height: 5px;
+    background-color: #4d285c;
+    border-radius: 8px;
+  }
+
+  .avatar {
+    flex: 1;
+    text-align: center;
+  }
+
+  .avatar img {
+    /*Esto edita mi foto*/
+    width: 415px;
+    height: 530px;    
+    border-radius: 50%;
+    border: 4px solid #2C2C2C;
+  }
+
+  h1 {
+    color: #FFFFFF;
+    font-size: 2.5rem;
+    margin-bottom: 0.3rem;
+  }
+
+  h2 {
+    color: #FFFFFF;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .section-skills {
+    /*Toda esta parte se encarga de darle diseño a el apartado de mis habilidades tales como borde y color*/
+    margin-top: 2rem;
+  }
+
+  .section-skills, .section-projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .card, .skill-tag {
+    background-color: #1E1E1E;
+    border-radius: 12px;
+    padding: 1rem;
+    color: #FFFFFF;
+  }
+
+  .card {
+    flex: 1 1 calc(33% - 0.9rem);
+    transition: transform 0.3s ease;
+    box-shadow: 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    background-color: #121212;
+  }
+
+  .skill-tag {
+    display: inline-block;
+    background-color: #2F2F2F;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    
+  }
+
+  .skill-tag:nth-child(1):hover{
+    transform: scale(1.1);
+    background-color: #EF4C1C;
+    font-weight: bold;
+    box-shadow: 0 8px 20px rgba(247, 120, 0, 0.4);
+    text-transform: uppercase;
+  }
+  .skill-tag:nth-child(2):hover{
+    transform: scale(1.1);
+    background-color: #A55EFF;
+    font-weight: bold;
+    box-shadow: 0 8px 20px rgba(165, 94, 255, 0.5);
+    text-transform: uppercase;
+  }
+  .skill-tag:nth-child(3):hover{
+    transform: scale(1.1);
+    background-color: #E44D26;
+    font-weight: bold;
+    box-shadow: 0 8px 20px  rgba(228, 77, 38, 1);
+    text-transform: uppercase;
+  }
+  .skill-tag:nth-child(4):hover{
+    transform: scale(1.1);
+    background-color: #264DE4;
+    font-weight: bold;
+    box-shadow: 0 8px 20px  rgba(38, 77, 228, 1);
+    text-transform: uppercase;
+  }
+  .skill-tag:nth-child(5):hover{
+    transform: scale(1.1);
+    background-color: #4d285c;
+    font-weight: bold;
+    box-shadow: 0 8px 20px  rgba(77, 40, 92, 1);
+    text-transform: uppercase;
+  }
+  .skill-tag:nth-child(6):hover{
+    transform: scale(1.1);
+    background-color: #00C4CC;
+    font-weight: bold;
+    box-shadow: 0 8px 20px  rgba(0, 196, 204, 1);
+    text-transform: uppercase;
+  }
+
+  .cv-button{
+    /* Aqui se encuentra el diseño del boton para descargar la hoja de vida*/
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: #4d285c;
+    color: #FFFFFF;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 1rem;
+    box-shadow: 0 6px 15px rgba(77, 40, 92, 0.3);
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 1rem;
+    width: 91%;
+    text-align: center;
+  }
+
+  
+  .cv-button:hover {
+    background-color: #4d285c;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(77, 40, 92, 0.5);
+  }
+
+  .contact p {
+    margin: 0.3rem 0;
+  }
+
+  @media (max-width: 900px) {
+    /*Esto se encarga de que sea medio responsive ya que es algo importante*/
+    .container {
+      flex-direction: column;
+      padding: 1rem;
+    }
+  
+    .avatar {
+      order: -1;
+      margin-bottom: 2rem;
+      flex: none;
+      text-align: center;
+    }
+  
+    .avatar img {
+      width: 80vw;
+      height: auto;
+      max-width: 300px;
+      max-height: 400px;
+    }
+  
+    .info {
+      flex: none;
+    }
+  
+    .card {
+      flex: 1 1 100%;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 2rem;
+    }
+  
+    h2 {
+      font-size: 1rem;
+      letter-spacing: 1px;
+    }
+  
+    .container {
+      padding: 1rem 0.5rem;
+    }
+  
+    .avatar img {
+      width: 70vw;
+      max-width: 250px;
+      max-height: 350px;
+    }
+  
+    .card {
+      flex: 1 1 100%;
+    }
+  
+    .skill-tag {
+      font-size: 0.8rem;
+      padding: 0.4rem 0.8rem;
+    }
+  }
